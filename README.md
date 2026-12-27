@@ -2,7 +2,7 @@
 
 <div align="center">
   <img
-    src="./HASINI-ironman.gif"
+    src="C:\Users\M_Hasini\Downloads\Hawli Dinazor.jpg"
     alt="HASINI — Iron Man animated banner"
     width="500%"
   />
